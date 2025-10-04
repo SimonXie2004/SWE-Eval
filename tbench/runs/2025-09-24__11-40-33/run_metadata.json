@@ -1,0 +1,30 @@
+{
+    "run_id": "2025-09-24__11-40-33",
+    "uuid": "625c4a40-dd3d-4d8f-9368-d0c889335d84",
+    "dataset_path": null,
+    "dataset_name": "terminal-bench-core",
+    "dataset_version": "head",
+    "output_path": "/home/simonxie/miniconda/lib/python3.12/site-packages/terminal_bench/runs",
+    "agent_name": "terminus-1",
+    "no_rebuild": false,
+    "cleanup": false,
+    "log_level": 20,
+    "task_ids": [
+        "hello-world"
+    ],
+    "exclude_task_ids": null,
+    "n_tasks": null,
+    "n_concurrent_trials": 4,
+    "n_attempts": 1,
+    "dataset_size": 1,
+    "accuracy": 0.0,
+    "model_name": "openai/gpt-4o",
+    "start_time": "2025-09-24T03:41:24.220607+00:00",
+    "end_time": "2025-09-24T03:48:57.463113+00:00",
+    "commit_hash": "unknown",
+    "username": "SimonXie2004",
+    "s3_bucket": null,
+    "agent_kwargs": null,
+    "pass_at_k": {},
+    "resumed_at": null
+}

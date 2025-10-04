@@ -1,0 +1,31 @@
+{
+    "id": "774f2cfa-a052-49c7-ae56-1c426999ba78",
+    "results": [
+        {
+            "id": "983fc07b-d2bb-47f4-a76c-ea22eac587e1",
+            "trial_name": "hello-world.1-of-1.2025-09-24__22-55-57",
+            "task_id": "hello-world",
+            "instruction": "Create a file called hello.txt in the current directory. Write \"Hello, world!\" to it.",
+            "is_resolved": null,
+            "failure_mode": "parse_error",
+            "parser_results": null,
+            "recording_path": "2025-09-24__22-55-57/hello-world/hello-world.1-of-1.2025-09-24__22-55-57/sessions/agent.cast",
+            "total_input_tokens": 845,
+            "total_output_tokens": 116,
+            "trial_started_at": "2025-09-24T14:56:17.819093+00:00",
+            "trial_ended_at": "2025-09-24T14:57:40.159333+00:00",
+            "agent_started_at": "2025-09-24T14:56:24.933949+00:00",
+            "agent_ended_at": "2025-09-24T14:56:33.304507+00:00",
+            "test_started_at": "2025-09-24T14:56:34.857718+00:00",
+            "test_ended_at": "2025-09-24T14:57:29.187294+00:00"
+        }
+    ],
+    "pass_at_k": {},
+    "n_resolved": 0,
+    "n_unresolved": 1,
+    "resolved_ids": [],
+    "unresolved_ids": [
+        "hello-world"
+    ],
+    "accuracy": 0.0
+}

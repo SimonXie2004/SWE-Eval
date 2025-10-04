@@ -1,0 +1,30 @@
+{
+    "run_id": "2025-09-24__22-55-57",
+    "uuid": "8749f728-a59e-4c47-99fd-ac7f47214932",
+    "dataset_path": null,
+    "dataset_name": "terminal-bench-core",
+    "dataset_version": "head",
+    "output_path": "/home/simonxie/sunblaze/runs",
+    "agent_name": "terminus-1",
+    "no_rebuild": false,
+    "cleanup": false,
+    "log_level": 20,
+    "task_ids": [
+        "hello-world"
+    ],
+    "exclude_task_ids": null,
+    "n_tasks": null,
+    "n_concurrent_trials": 4,
+    "n_attempts": 1,
+    "dataset_size": 1,
+    "accuracy": 0.0,
+    "model_name": "openai/gpt-4o",
+    "start_time": "2025-09-24T14:56:17.812922+00:00",
+    "end_time": "2025-09-24T14:57:40.162894+00:00",
+    "commit_hash": "unknown",
+    "username": "SimonXie2004",
+    "s3_bucket": null,
+    "agent_kwargs": null,
+    "pass_at_k": {},
+    "resumed_at": null
+}

@@ -1,0 +1,42 @@
+root@3d55ca6e3967:/app# bash /tests/run-tests.sh; tmux wait -S done
+Get:1 http://deb.debian.org/debian bookworm InRelease [151 kB]
+Err:2 http://deb.debian.org/debian bookworm-updates InRelease
+  500  reading HTTP response body: unexpected EOF [IP: 146.75.94.132 80]
+Get:3 http://deb.debian.org/debian-security bookworm-security InRelease [48.0 kB]
+Ign:4 http://deb.debian.org/debian bookworm/main amd64 Packages
+Get:5 http://deb.debian.org/debian-security bookworm-security/main amd64 Packages [279 kB]
+Err:4 http://deb.debian.org/debian bookworm/main amd64 Packages
+  500  reading HTTP response body: unexpected EOF [IP: 146.75.94.132 80]
+Ign:4 http://deb.debian.org/debian bookworm/main amd64 Packages
+Err:4 http://deb.debian.org/debian bookworm/main amd64 Packages
+  500  reading HTTP response body: unexpected EOF [IP: 146.75.94.132 80]
+Ign:4 http://deb.debian.org/debian bookworm/main amd64 Packages
+Err:4 http://deb.debian.org/debian bookworm/main amd64 Packages
+  500  reading HTTP response body: unexpected EOF [IP: 146.75.94.132 80]
+Reading package lists... Done
+E: Failed to fetch http://deb.debian.org/debian/dists/bookworm-updates/InRelease  500  reading HTTP response body: unexpected EOF [IP: 146.75.94.132 80]
+E: The repository 'http://deb.debian.org/debian bookworm-updates InRelease' is not signed.
+N: Updating from such a repository can't be done securely, and is therefore disabled by default.
+N: See apt-secure(8) manpage for repository creation and user configuration details.
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+Some packages could not be installed. This may mean that you have
+requested an impossible situation or if you are using the unstable
+distribution that some required packages have not yet been created
+or been moved out of Incoming.
+The following information may help to resolve the situation:
+
+The following packages have unmet dependencies:
+ libcurl4 : Depends: libbrotli1 (>= 0.6.0) but it is not installable
+            Depends: libldap-2.5-0 (>= 2.5.4) but it is not installable
+            Depends: libpsl5 (>= 0.16.0) but it is not installable
+            Depends: librtmp1 (>= 2.3) but it is not installable
+            Depends: libssh2-1 (>= 1.7.0) but it is not installable
+E: Unable to correct problems, you have held broken packages.
+/tests/run-tests.sh: line 10: curl: command not found
+/tests/run-tests.sh: line 12: /root/.local/bin/env: No such file or directory
+/tests/run-tests.sh: line 20: uv: command not found
+/tests/run-tests.sh: line 21: uv: command not found
+/tests/run-tests.sh: line 25: uv: command not found
+root@3d55ca6e3967:/app#

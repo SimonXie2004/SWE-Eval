@@ -1,0 +1,40 @@
+Processing tasks in duration order (longest first):
++-----+-------------+------------+------------+
+|   # | Task Name   | Duration   | Source     |
++=====+=============+============+============+
+|   1 | hello-world | 9m 0s      | calculated |
++-----+-------------+------------+------------+
+Total tasks: 1
+Starting harness run
+Run ID: 2025-09-24__12-02-26
+Running task: hello-world
+Running docker compose command: docker compose -p hello-world-1-of-1-2025-09-24__12-02-26 -f /home/simonxie/.cache/terminal-bench/terminal-bench-core/head/hello-world/docker-compose.yaml build
+Running docker compose command: docker compose -p hello-world-1-of-1-2025-09-24__12-02-26 -f /home/simonxie/.cache/terminal-bench/terminal-bench-core/head/hello-world/docker-compose.yaml up -d
+Starting recording.
+Sending keys: ['asciinema rec --stdin /logs/agent.cast', 'Enter'] min_timeout_sec: 1.0 max_timeout_sec: 180.0
+Sending keys: ['clear', 'Enter'] min_timeout_sec: 0.0 max_timeout_sec: 180.0
+Making call to openai/gpt-4o
+Making call to openai/gpt-4o
+Making call to openai/gpt-4o
+Agent timed out after 900.0s for task hello-world.
+Agent failed with mode FailureMode.AGENT_TIMEOUT, continuing with test execution
+Starting recording.
+Sending keys: ['asciinema rec --stdin /logs/tests.cast', 'Enter'] min_timeout_sec: 1.0 max_timeout_sec: 180.0
+Sending keys: ['clear', 'Enter'] min_timeout_sec: 0.0 max_timeout_sec: 180.0
+Sending keys: ['bash ', '/tests/run-tests.sh', '; tmux wait -S done', 'Enter'] min_timeout_sec: 0.0 max_timeout_sec: 180.0
+Error in LLM interaction: RetryError[<Future at 0x751b1e753e60 state=finished raised InternalServerError>]
+Making call to openai/gpt-4o
+Blocking command completed in 80.39s.
+Stopping recording.
+Sending keys: ['C-d'] min_timeout_sec: 0.1 max_timeout_sec: 180.0
+Stopping recording.
+Sending keys: ['C-d'] min_timeout_sec: 0.1 max_timeout_sec: 180.0
+Running docker compose command: docker compose -p hello-world-1-of-1-2025-09-24__12-02-26 -f /home/simonxie/.cache/terminal-bench/terminal-bench-core/head/hello-world/docker-compose.yaml down
+Error parsing results for task hello-world: No short test summary info found in the provided content.. It's possible that the tests failed to run. Inspect /home/simonxie/sunblaze/runs/2025-09-24__12-02-26/hello-world/hello-world.1-of-1.2025-09-24__12-02-26/panes/post-test.txt for more information.
+Making call to openai/gpt-4o
+Making call to openai/gpt-4o
+Error in LLM interaction: RetryError[<Future at 0x751b1e40fc50 state=finished raised InternalServerError>]
+Making call to openai/gpt-4o
+Making call to openai/gpt-4o
+Making call to openai/gpt-4o
+Error in LLM interaction: RetryError[<Future at 0x751b204d0650 state=finished raised InternalServerError>]
