@@ -1,0 +1,2 @@
+[console_scripts]
+amicus = amicus.cli:app

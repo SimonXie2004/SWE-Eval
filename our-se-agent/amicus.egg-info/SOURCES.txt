@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+amicus/__init__.py
+amicus/agent.py
+amicus/cli.py
+amicus/utils.py
+amicus.egg-info/PKG-INFO
+amicus.egg-info/SOURCES.txt
+amicus.egg-info/dependency_links.txt
+amicus.egg-info/entry_points.txt
+amicus.egg-info/requires.txt
+amicus.egg-info/top_level.txt

@@ -22,6 +22,7 @@ shopt -s dotglob
 sudo mv ./sympy/* /testbed/
 shopt -u dotglob
 sudo chown $USER:$USER /testbed
+# sudo chown root:root /testbed # revert
 cd /testbed
 
 mini-extra swebench-single \
